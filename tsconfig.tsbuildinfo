@@ -1,1 +1,0 @@
-{"root":["./src/data.ts","./src/main.tsx","./src/components/AppShell.tsx","./src/components/Companion.tsx","./src/components/icons.tsx","./src/components/ui.tsx","./src/pages/Agents.tsx","./src/pages/Command.tsx","./src/pages/CompanionGallery.tsx","./src/pages/Decision.tsx","./src/pages/Placeholder.tsx","./src/pages/Shipment.tsx","./src/state/amy.tsx"],"version":"5.8.3"}
